@@ -76,8 +76,8 @@ export const portfolioData = {
     // Footer / Contact details
     contact: {
         email: "chandrabhankushwaha311@gmail.com",
-        linkedin: "https://linkedin.com/",
-        github: "https://github.com/",
+        linkedin: "https://www.linkedin.com/in/chandrabhan-kushwaha-3a7987322",
+        github: "https://github.com/chandrabhan-kushwaha",
         copyrightYear: new Date().getFullYear(),
         studioName: "ck"
     }
